@@ -1,0 +1,52 @@
+body{
+    background:linear-gradient(rgb(5, 26, 53),rgb(15, 48, 87)) ;
+    height: 100vh;
+}
+
+
+
+h1{
+    text-align: center; 
+    color: rgb(150, 139, 127);
+}
+
+p{
+    text-align: left;
+    font-size: 17px;
+        color: rgb(85, 138, 182);
+}
+.class{
+    overflow: auto;
+}
+.img{
+    
+    float: right;
+    
+    text-align: right;
+    
+
+}
+.back{
+    text-decoration-line: none
+    ;
+    background-color: white;
+    border-color: white;
+
+    color: black
+    ;
+     
+    text-align: center;
+    width: 100%;
+    height: 45px;
+    background-color: rgb(38, 9, 85);
+    border: none;
+    outline: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 20px;
+    text-align: center;
+
+}
+p::selection{
+    background-color:rgb(61, 66, 73); color:rgb(3, 21, 46)  ;
+}

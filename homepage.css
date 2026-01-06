@@ -1,0 +1,58 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   min-height: 100vh;
+    
+    background-image: url(wallpaperflare.com_mr\ \(5\).jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.class{
+
+    
+    font-size: 30px;
+    
+     
+
+     background: transparent;
+     color: black; 
+     
+        margin-bottom:  10%; 
+        font-size: 20px;
+        color: rgb(85, 138, 182);
+     
+    text-decoration-line: none ;
+        
+}
+a{ 
+    text-decoration: none;
+    list-style-type: none;
+        color: rgb(101, 145, 180);
+    font-size: 30px;
+    margin-top: 2%;
+     text-align: center;
+    width: 100%;
+    height: 60px;
+    border: 2px white ;
+    display: flex ;
+    
+    
+      text-align: center;
+    width: 100%;
+    height: 45px;
+    background-color: rgb(10, 10, 37) ;
+    border: none;
+    outline: none;
+    border-radius: 6px;
+    cursor: pointer;
+    
+}
+a:hover{
+    color: rgb(126, 124, 145);
+}
+ul{
+    list-style-type: none;
+
+}
